@@ -1,10 +1,14 @@
-/parser/input/
-/parser/output/
+*input/
+*output/
+*llm_context/
 
-/compositing/output/
 /compositing/thumbnails/
 /compositing/make_thumbnails.py
 
+
+/stereoscopy/*
+
+*colmap/
 *.blend1
 
 *venv/
